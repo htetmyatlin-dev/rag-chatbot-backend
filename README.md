@@ -53,6 +53,7 @@ Start the development server with automatic reload:
 
 ```sh
 npm run dev
+npm run worker
 ```
 
 The API listens on port `8080` by default; set `PORT` to change it. To compile and run the production build:
